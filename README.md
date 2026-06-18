@@ -1,52 +1,84 @@
 # ExpenseTracker Pro
 
-A Python-based expense management application developed using SQLite.
+A Python-based Expense Management System developed using SQLite for tracking expenses, shared contributions, settlements, and spending analytics.
 
 ## Features
 
-* Add Expenses
-* View Expenses
-* Update Expenses
-* Delete Expenses
+* Add Expense
+* View Expense
+* Update Expense
+* Delete Expense
 * Add Contributions
 * View Contributions
 * Monthly Summary
-* Expense Settlement
-* Category Analytics
+* Expense Settlement Calculation
+* Category-wise Analytics
+* Top Spending Category
 * Pending Settlements
+* Date Validation
+* Exception Handling
 
 ## Technologies Used
 
 * Python
 * SQLite
 * SQL
+* Git
+* GitHub
 * VS Code
 
-## Concepts Implemented
+## Concepts Demonstrated
 
 * Functions
-* Exception Handling
 * Loops
 * Conditional Statements
+* Exception Handling
 * CRUD Operations
 * Database Connectivity
-* Aggregation Queries
+* SQL Aggregation
+* GROUP BY Queries
 * Modular Programming
 
-## Sample Analytics
+## Project Structure
+
+ExpenseTrackerPro/
+├── app.py
+├── database.py
+├── expenses.db
+├── README.md
+├── requirements.txt
+├── screenshots/
+└── docs/
+
+## Sample Features
+
+### Monthly Summary
 
 * Total Expenses
 * Total Contributions
 * Actual Spending
-* Top Spending Category
+
+### Category Analytics
+
+* Category-wise Expense Breakdown
+* Highest Spending Category
+
+### Settlement Tracking
+
+* Shared Expense Management
+* Contribution Tracking
+* Pending Settlement Calculation
 
 ## Future Enhancements
 
 * Flask Web Application
-* Login System
-* User Accounts
-* Data Visualization Dashboard
+* User Authentication
+* Interactive Dashboard
+* Data Visualization
+* Export Reports to PDF
 
 ## Author
 
-Sarth Thale
+Sarth Thale,Tejit Pawar
+B.Tech EXTC
+Vidyalankar Institute of Technology
